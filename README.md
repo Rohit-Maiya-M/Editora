@@ -34,3 +34,4 @@ Earlier validation of this same ZIP (2026-11-14, 54 unit / 10 security / 30 brow
 Re-run on 2026-12-07 on Python 3.10 without the model package: 54 unit tests, security test and browser test all passed without the model package. Model-assisted generation was not run in that check. See [START_HERE.md](START_HERE.md) for the full setup.
 
 For the presentation walkthrough, architecture, model details and likely questions, see [DEMO_GUIDE.md](DEMO_GUIDE.md).
+More options for the model: `agy_adapter/README.md` (Antigravity CLI, not offline, untested against the real CLI) and `demo_replay/README.md` (saved-answer replay).

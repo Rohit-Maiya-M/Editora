@@ -92,3 +92,9 @@ Backup if the model is slow or crashes: the Overview run works with no model at 
 - **Does it break Amazon's rules?** It never touches Amazon. It only prepares files.
 - **What would you do next?** Live market research, a larger labelled test set, Windows support, and testing the PDFs in KDP Previewer.
 - **Who built what?** (Answer truthfully about your own contribution and which parts an AI coding assistant wrote.)
+
+## 8. Other ways to run the model (added later)
+
+- **Antigravity CLI adapter** (`agy_adapter/`): lets Editora use Google's Antigravity CLI as the model. Not offline: prompts go to Google through your account. Written from Google's headless-mode docs and tested only against a fake CLI, so run the checks in `agy_adapter/README.md` before using it in front of people.
+- **Replay mode** (`demo_replay/`): plays saved answers for one fixed brief, no model running. It is a replay, say so.
+- The offline Qwen path in section 6 is still the only one where nothing leaves the computer.
