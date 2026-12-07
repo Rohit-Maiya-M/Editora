@@ -32,3 +32,5 @@ python tests/browser_test.py                           # needs google-chrome; ex
 Earlier validation of this same ZIP (2026-11-14, 54 unit / 10 security / 30 browser checks, all passed) is in `evidence/VALIDATION_REPORT_2026-11-14.txt`.
 
 Re-run on 2026-12-07 on Python 3.10 without the model package: 54 unit tests, security test and browser test all passed without the model package. Model-assisted generation was not run in that check. See [START_HERE.md](START_HERE.md) for the full setup.
+
+For the presentation walkthrough, architecture, model details and likely questions, see [DEMO_GUIDE.md](DEMO_GUIDE.md).
