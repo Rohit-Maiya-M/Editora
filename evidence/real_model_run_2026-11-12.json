@@ -1,0 +1,15 @@
+{
+ "artifact": "real model run",
+ "run_at": "2026-11-12 19:14-19:17 IST",
+ "environment": "Linux test environment, 2 CPU cores, about 2 GB RAM, no GPU, model served on 127.0.0.1 by llama-cpp-python 0.3.36",
+ "model": "Qwen/Qwen2.5-1.5B-Instruct-GGUF, file qwen2.5-1.5b-instruct-q4_k_m.gguf (1,117,320,736 bytes, SHA-256 6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e), license Apache-2.0 per https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct-GGUF and the repo LICENSE file",
+ "what_ran": "python -m editora.agent generate and the Create page in the browser test, against this model. Generation took about 13 seconds for 3 puzzles.",
+ "first_attempt": "Failed: the small model returned malformed JSON (unquoted keys, mismatched brackets). The connector now asks for schema-constrained JSON and retries up to 3 times with the error fed back.",
+ "result": "3 candidate puzzles passed structure and grid-placement checks and were staged, labelled model-generated, unreviewed.",
+ "quality_notes": [
+  "The model copied the example title from the prompt in two runs; the example was changed to a neutral one.",
+  "One word did not belong (a bird genus name in a baking puzzle) and the checks cannot catch that; a person must read the words.",
+  "A 1.5B model is a prototype-grade writer. Facts and book text still come from stored, sourced material."
+ ],
+ "not_shown": "No quality benchmark, no Windows run, no run on the user's laptop."
+}

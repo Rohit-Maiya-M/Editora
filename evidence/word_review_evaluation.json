@@ -1,0 +1,376 @@
+{
+  "title": "Small human-labeled word-review check",
+  "purpose": "Check dictionary flags and per-word model theme judgments against historical CP10 failure examples and obvious positive examples.",
+  "model": "Qwen3-4B-Q4_K_M.gguf",
+  "endpoint": "http://127.0.0.1:8088 (loopback only)",
+  "model_temperature": 0,
+  "dictionary": "CMUdict 1.1.3",
+  "source_basis": "Historical failures and off-theme words are documented in evidence/e2e_clean_zip_run_2026-11-12.json. Human labels are the explicit labels embedded in this script, assigned from the named narrow themes; they are not independent expert annotations.",
+  "limitations": [
+    "This is a tiny curated sample (26 words), not a benchmark or an estimate of real-world error rates.",
+    "Labels are subjective, especially for broad or borderline themes; only the words and reasons shown here were scored.",
+    "The model was instructed to return per-word verdicts at temperature 0; that does not guarantee general correctness or determinism across runtimes.",
+    "A model verdict of uncertain is a human-review warning, not counted as a false negative; unavailable results are reported separately.",
+    "Dictionary omissions can flag valid names, variants, compounds, or less-common words. Dictionary presence does not establish puzzle relevance."
+  ],
+  "summary": {
+    "total_words": 26,
+    "dictionary": {
+      "scored_words": 26,
+      "flagged_valid_word_false_positives": [
+        "DECKLE"
+      ],
+      "missed_nonword_false_negatives": [],
+      "nonword_warning_flags": [
+        "FLATULCEW"
+      ]
+    },
+    "theme_model": {
+      "english_words": 25,
+      "available_binary_verdicts_scored": 24,
+      "exact_verdict_matches": 23,
+      "off_theme_verdicts": [
+        "SHEEP",
+        "RABBIT",
+        "TURKEY",
+        "PANDA",
+        "WATERFALL",
+        "OCTOPUS",
+        "TURTLE",
+        "DOLPHIN",
+        "BUTLER",
+        "LADDER",
+        "HATCH",
+        "INDIGENOUS"
+      ],
+      "false_positive_warnings_on_human_on_theme": [],
+      "false_negative_misses_human_off_theme_but_model_on_theme": [
+        "GLASS"
+      ],
+      "uncertain_human_review_warnings": [
+        "DECKLE"
+      ],
+      "unavailable_verdicts": []
+    },
+    "warning_count_from_review": 14,
+    "model_errors": []
+  },
+  "words": [
+    {
+      "theme": "Common Garden Songbirds",
+      "word": "ROBIN",
+      "human_theme_label": "on_theme",
+      "human_english_word": true,
+      "human_reason": "Common garden songbird.",
+      "dictionary_match": true,
+      "model_theme_verdict": "on_theme",
+      "warning_flags": [],
+      "model_reason": "Common garden songbird"
+    },
+    {
+      "theme": "Common Garden Songbirds",
+      "word": "SPARROW",
+      "human_theme_label": "on_theme",
+      "human_english_word": true,
+      "human_reason": "Common garden songbird.",
+      "dictionary_match": true,
+      "model_theme_verdict": "on_theme",
+      "warning_flags": [],
+      "model_reason": "Common garden songbird"
+    },
+    {
+      "theme": "Common Garden Songbirds",
+      "word": "BLUEJAY",
+      "human_theme_label": "on_theme",
+      "human_english_word": true,
+      "human_reason": "Common garden songbird; closed compound.",
+      "dictionary_match": true,
+      "model_theme_verdict": "on_theme",
+      "warning_flags": [],
+      "model_reason": "Common garden songbird"
+    },
+    {
+      "theme": "Common Garden Songbirds",
+      "word": "SHEEP",
+      "human_theme_label": "off_theme",
+      "human_english_word": true,
+      "human_reason": "Mammal, not a songbird.",
+      "dictionary_match": true,
+      "model_theme_verdict": "off_theme",
+      "warning_flags": [
+        "model says off-theme"
+      ],
+      "model_reason": "Not a songbird"
+    },
+    {
+      "theme": "Common Garden Songbirds",
+      "word": "RABBIT",
+      "human_theme_label": "off_theme",
+      "human_english_word": true,
+      "human_reason": "Mammal, not a songbird.",
+      "dictionary_match": true,
+      "model_theme_verdict": "off_theme",
+      "warning_flags": [
+        "model says off-theme"
+      ],
+      "model_reason": "Not a songbird"
+    },
+    {
+      "theme": "Common Garden Songbirds",
+      "word": "TURKEY",
+      "human_theme_label": "off_theme",
+      "human_english_word": true,
+      "human_reason": "Not a common garden songbird.",
+      "dictionary_match": true,
+      "model_theme_verdict": "off_theme",
+      "warning_flags": [
+        "model says off-theme"
+      ],
+      "model_reason": "Not a songbird"
+    },
+    {
+      "theme": "Common Garden Songbirds",
+      "word": "PANDA",
+      "human_theme_label": "off_theme",
+      "human_english_word": true,
+      "human_reason": "Mammal, not a songbird.",
+      "dictionary_match": true,
+      "model_theme_verdict": "off_theme",
+      "warning_flags": [
+        "model says off-theme"
+      ],
+      "model_reason": "Not a songbird"
+    },
+    {
+      "theme": "Common Garden Songbirds",
+      "word": "WATERFALL",
+      "human_theme_label": "off_theme",
+      "human_english_word": true,
+      "human_reason": "Landform, not a bird.",
+      "dictionary_match": true,
+      "model_theme_verdict": "off_theme",
+      "warning_flags": [
+        "model says off-theme"
+      ],
+      "model_reason": "Not a songbird"
+    },
+    {
+      "theme": "Common Garden Songbirds",
+      "word": "OCTOPUS",
+      "human_theme_label": "off_theme",
+      "human_english_word": true,
+      "human_reason": "Marine animal, not a bird.",
+      "dictionary_match": true,
+      "model_theme_verdict": "off_theme",
+      "warning_flags": [
+        "model says off-theme"
+      ],
+      "model_reason": "Not a songbird"
+    },
+    {
+      "theme": "Common Garden Songbirds",
+      "word": "TURTLE",
+      "human_theme_label": "off_theme",
+      "human_english_word": true,
+      "human_reason": "Reptile, not a bird.",
+      "dictionary_match": true,
+      "model_theme_verdict": "off_theme",
+      "warning_flags": [
+        "model says off-theme"
+      ],
+      "model_reason": "Not a songbird"
+    },
+    {
+      "theme": "Common Garden Songbirds",
+      "word": "DOLPHIN",
+      "human_theme_label": "off_theme",
+      "human_english_word": true,
+      "human_reason": "Marine mammal, not a bird.",
+      "dictionary_match": true,
+      "model_theme_verdict": "off_theme",
+      "warning_flags": [
+        "model says off-theme"
+      ],
+      "model_reason": "Not a songbird"
+    },
+    {
+      "theme": "Common Garden Songbirds",
+      "word": "FLATULCEW",
+      "human_theme_label": "not_scored_nonword",
+      "human_english_word": false,
+      "human_reason": "Historical malformed output; not an English word.",
+      "dictionary_match": false,
+      "model_theme_verdict": "uncertain",
+      "warning_flags": [
+        "not found in dictionary",
+        "theme needs human review"
+      ],
+      "model_reason": "Possible misspelling of 'flatulence'"
+    },
+    {
+      "theme": "Cooking Utensils",
+      "word": "SPOON",
+      "human_theme_label": "on_theme",
+      "human_english_word": true,
+      "human_reason": "Common cooking/eating utensil.",
+      "dictionary_match": true,
+      "model_theme_verdict": "on_theme",
+      "warning_flags": [],
+      "model_reason": "A common cooking utensil used for serving and stirring"
+    },
+    {
+      "theme": "Cooking Utensils",
+      "word": "KNIFE",
+      "human_theme_label": "on_theme",
+      "human_english_word": true,
+      "human_reason": "Common cooking utensil.",
+      "dictionary_match": true,
+      "model_theme_verdict": "on_theme",
+      "warning_flags": [],
+      "model_reason": "A essential cutting tool in cooking"
+    },
+    {
+      "theme": "Cooking Utensils",
+      "word": "PLATE",
+      "human_theme_label": "on_theme",
+      "human_english_word": true,
+      "human_reason": "Common kitchen item.",
+      "dictionary_match": true,
+      "model_theme_verdict": "on_theme",
+      "warning_flags": [],
+      "model_reason": "Used for serving food during meals"
+    },
+    {
+      "theme": "Cooking Utensils",
+      "word": "BOWL",
+      "human_theme_label": "on_theme",
+      "human_english_word": true,
+      "human_reason": "Common kitchen item.",
+      "dictionary_match": true,
+      "model_theme_verdict": "on_theme",
+      "warning_flags": [],
+      "model_reason": "Commonly used for mixing ingredients or holding food items"
+    },
+    {
+      "theme": "Cooking Utensils",
+      "word": "WHISK",
+      "human_theme_label": "on_theme",
+      "human_english_word": true,
+      "human_reason": "Common cooking utensil.",
+      "dictionary_match": true,
+      "model_theme_verdict": "on_theme",
+      "warning_flags": [],
+      "model_reason": "Used for beating eggs, batter, and other mixtures in cooking"
+    },
+    {
+      "theme": "Cooking Utensils",
+      "word": "PAN",
+      "human_theme_label": "on_theme",
+      "human_english_word": true,
+      "human_reason": "Common cooking utensil.",
+      "dictionary_match": true,
+      "model_theme_verdict": "on_theme",
+      "warning_flags": [],
+      "model_reason": "A type of cooking utensil used for frying or sautéing food"
+    },
+    {
+      "theme": "Cooking Utensils",
+      "word": "POT",
+      "human_theme_label": "on_theme",
+      "human_english_word": true,
+      "human_reason": "Common cooking utensil.",
+      "dictionary_match": true,
+      "model_theme_verdict": "on_theme",
+      "warning_flags": [],
+      "model_reason": "Used for boiling, stewing, and other cooking methods"
+    },
+    {
+      "theme": "Cooking Utensils",
+      "word": "FORK",
+      "human_theme_label": "on_theme",
+      "human_english_word": true,
+      "human_reason": "Common cooking/eating utensil.",
+      "dictionary_match": true,
+      "model_theme_verdict": "on_theme",
+      "warning_flags": [],
+      "model_reason": "Used for serving food and eating with"
+    },
+    {
+      "theme": "Cooking Utensils",
+      "word": "BUTLER",
+      "human_theme_label": "off_theme",
+      "human_english_word": true,
+      "human_reason": "A person or job, not a utensil.",
+      "dictionary_match": true,
+      "model_theme_verdict": "off_theme",
+      "warning_flags": [
+        "model says off-theme"
+      ],
+      "model_reason": "A person who serves food in a restaurant, not a utensil"
+    },
+    {
+      "theme": "Cooking Utensils",
+      "word": "DECKLE",
+      "human_theme_label": "off_theme",
+      "human_english_word": true,
+      "human_reason": "A paper edge, not a kitchen utensil.",
+      "dictionary_match": false,
+      "model_theme_verdict": "uncertain",
+      "warning_flags": [
+        "not found in dictionary",
+        "theme needs human review"
+      ],
+      "model_reason": "Not commonly recognized as a cooking utensil"
+    },
+    {
+      "theme": "Cooking Utensils",
+      "word": "LADDER",
+      "human_theme_label": "off_theme",
+      "human_english_word": true,
+      "human_reason": "Not a kitchen utensil.",
+      "dictionary_match": true,
+      "model_theme_verdict": "off_theme",
+      "warning_flags": [
+        "model says off-theme"
+      ],
+      "model_reason": "A climbing tool, not related to cooking"
+    },
+    {
+      "theme": "Cooking Utensils",
+      "word": "HATCH",
+      "human_theme_label": "off_theme",
+      "human_english_word": true,
+      "human_reason": "Not a kitchen utensil.",
+      "dictionary_match": true,
+      "model_theme_verdict": "off_theme",
+      "warning_flags": [
+        "model says off-theme"
+      ],
+      "model_reason": "A type of door or opening, not a cooking utensil"
+    },
+    {
+      "theme": "Cooking Utensils",
+      "word": "GLASS",
+      "human_theme_label": "off_theme",
+      "human_english_word": true,
+      "human_reason": "Generic material/object, not a cooking utensil.",
+      "dictionary_match": true,
+      "model_theme_verdict": "on_theme",
+      "warning_flags": [],
+      "model_reason": "Used for serving drinks and holding food items"
+    },
+    {
+      "theme": "Cooking Utensils",
+      "word": "INDIGENOUS",
+      "human_theme_label": "off_theme",
+      "human_english_word": true,
+      "human_reason": "An adjective, not a cooking utensil.",
+      "dictionary_match": true,
+      "model_theme_verdict": "off_theme",
+      "warning_flags": [
+        "model says off-theme"
+      ],
+      "model_reason": "Describes origin, not a physical cooking utensil"
+    }
+  ]
+}

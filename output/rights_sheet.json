@@ -1,0 +1,212 @@
+[
+ {
+  "puzzle": "Backyard Birds",
+  "kind": "fact",
+  "text": "Fun fact: Owls can turn their heads about 270 degrees.",
+  "source": "https://www.nationalgeographic.com/animals/article/how-owls-twist-heads-almost-360-degrees",
+  "status": "ok"
+ },
+ {
+  "puzzle": "Fruit Bowl",
+  "kind": "fact",
+  "text": "Fun fact: Botanically speaking, a banana is a berry.",
+  "source": "https://www.livescience.com/57477-why-are-bananas-considered-berries.html",
+  "status": "ok"
+ },
+ {
+  "puzzle": "Garden Vegetables",
+  "kind": "fact",
+  "text": "Fun fact: Carrots have been grown in purple, yellow and red as well as orange.",
+  "source": "https://www.ars.usda.gov/midwest-area/madison-wi/vegetable-crops-research/docs/simon-carrot-facts/",
+  "status": "ok"
+ },
+ {
+  "puzzle": "In the Kitchen",
+  "kind": "fact",
+  "text": "Fun fact: The white cloud above a kettle is mostly tiny drops of water, because true steam is invisible.",
+  "source": "https://energyeducation.ca/encyclopedia/Water_vapour",
+  "status": "ok"
+ },
+ {
+  "puzzle": "Weather Watch",
+  "kind": "fact",
+  "text": "Fun fact: Snow crystals grow with six sides.",
+  "source": "https://www.snowcrystals.com/science/science.html",
+  "status": "ok"
+ },
+ {
+  "puzzle": "Sea Creatures",
+  "kind": "fact",
+  "text": "Fun fact: An octopus has three hearts.",
+  "source": "https://www.livescience.com/how-many-hearts-does-an-octopus-have",
+  "status": "ok"
+ },
+ {
+  "puzzle": "Farm Animals",
+  "kind": "fact",
+  "text": "Fun fact: In studies, sheep have learned to recognize human faces.",
+  "source": "https://www.cam.ac.uk/research/news/sheep-are-able-to-recognise-human-faces-from-photographs",
+  "status": "ok"
+ },
+ {
+  "puzzle": "Trees",
+  "kind": "fact",
+  "text": "Fun fact: In many trees, one growth ring usually marks one year.",
+  "source": "https://extension.psu.edu/what-exactly-are-growth-rings",
+  "status": "ok"
+ },
+ {
+  "puzzle": "Flowers",
+  "kind": "fact",
+  "text": "Fun fact: Tulips grow from bulbs that are planted in autumn.",
+  "source": "https://yardandgarden.extension.iastate.edu/faq/when-best-time-plant-tulips",
+  "status": "ok"
+ },
+ {
+  "puzzle": "Herbs and Spices",
+  "kind": "fact",
+  "text": "Fun fact: Cinnamon comes from the inner bark of a tree.",
+  "source": "https://www.kew.org/plants/cinnamon",
+  "status": "ok"
+ },
+ {
+  "puzzle": "Around the House",
+  "kind": "prompt",
+  "text": "Try this: Look around the room. How many of these words can you spot?",
+  "source": null,
+  "status": "ok"
+ },
+ {
+  "puzzle": "Days and Months",
+  "kind": "fact",
+  "text": "Fun fact: A leap year adds an extra day to February.",
+  "source": "https://www.timeanddate.com/date/leapyear.html",
+  "status": "ok"
+ },
+ {
+  "puzzle": "Music Time",
+  "kind": "fact",
+  "text": "Fun fact: A violin has four strings.",
+  "source": "https://www.yamaha.com/en/musical_instrument_guide/violin/mechanism/mechanism002.html",
+  "status": "ok"
+ },
+ {
+  "puzzle": "Travel Day",
+  "kind": "prompt",
+  "text": "Try this: Name three things you would always pack.",
+  "source": null,
+  "status": "ok"
+ },
+ {
+  "puzzle": "The Seasons",
+  "kind": "fact",
+  "text": "Fun fact: On an equinox, day and night are nearly equal in length.",
+  "source": "https://science.nasa.gov/solar-system/skywatching/night-sky-network/embracing-the-equinox/",
+  "status": "ok"
+ },
+ {
+  "puzzle": "Breakfast Table",
+  "kind": "prompt",
+  "text": "Try this: Which of these is your favourite on toast?",
+  "source": null,
+  "status": "ok"
+ },
+ {
+  "puzzle": "Garden Tools",
+  "kind": "fact",
+  "text": "Fun fact: Earthworms help loosen soil as they move through it.",
+  "source": "https://www.dpi.nsw.gov.au/agriculture/soils/guides/soil-biology/earthworms",
+  "status": "ok"
+ },
+ {
+  "puzzle": "Pets",
+  "kind": "prompt",
+  "text": "Try this: Which pet on this list have you had?",
+  "source": null,
+  "status": "ok"
+ },
+ {
+  "puzzle": "Sweet Treats",
+  "kind": "fact",
+  "text": "Fun fact: Caramel is made by heating sugar until it melts and turns brown.",
+  "source": "https://www.kingarthurbaking.com/blog/2022/12/12/how-to-make-caramel",
+  "status": "ok"
+ },
+ {
+  "puzzle": "Clothing",
+  "kind": "prompt",
+  "text": "Try this: Which item here would you wear on a cold day?",
+  "source": null,
+  "status": "ok"
+ },
+ {
+  "puzzle": "Mountains and Rivers",
+  "kind": "fact",
+  "text": "Fun fact: A glacier is a slow-moving river of ice.",
+  "source": "https://education.nationalgeographic.org/resource/glacier-moving-rivers-ice/",
+  "status": "ok"
+ },
+ {
+  "puzzle": "Hobbies",
+  "kind": "prompt",
+  "text": "Try this: Which hobby here would you like to try next?",
+  "source": null,
+  "status": "ok"
+ },
+ {
+  "puzzle": "School Days",
+  "kind": "prompt",
+  "text": "Try this: What was your favourite subject at school?",
+  "source": null,
+  "status": "ok"
+ },
+ {
+  "puzzle": "Nature Walk",
+  "kind": "fact",
+  "text": "Fun fact: Squirrels bury acorns, and some forgotten ones sprout into new trees.",
+  "source": "https://ssec.si.edu/stemvisions-blog/why-do-squirrels-bury-nuts-and-other-mysteries",
+  "status": "ok"
+ },
+ {
+  "puzzle": "Healthy Habits",
+  "kind": "prompt",
+  "text": "Try this: Take a short walk when you finish this puzzle.",
+  "source": null,
+  "status": "ok"
+ },
+ {
+  "puzzle": "Coffee Shop",
+  "kind": "fact",
+  "text": "Fun fact: Espresso is made by forcing hot water through finely ground coffee.",
+  "source": "https://www.espresso.co.nz/espresso-knowledge/what-is-espresso/",
+  "status": "ok"
+ },
+ {
+  "puzzle": "Sky and Space",
+  "kind": "fact",
+  "text": "Fun fact: Saturn's rings are made mostly of ice particles.",
+  "source": "https://www.esa.int/Science_Exploration/Space_Science/Cassini-Huygens/Saturn_s_rings",
+  "status": "ok"
+ },
+ {
+  "puzzle": "Holidays",
+  "kind": "prompt",
+  "text": "Try this: Which celebration here is your favourite?",
+  "source": null,
+  "status": "ok"
+ },
+ {
+  "puzzle": "Tools in the Shed",
+  "kind": "fact",
+  "text": "Fun fact: A spirit level shows when a surface is flat by the bubble in its tube.",
+  "source": "https://www.thisoldhouse.com/tools/how-to-choose-and-use-a-level",
+  "status": "ok"
+ },
+ {
+  "puzzle": "Cozy Home",
+  "kind": "prompt",
+  "text": "Try this: Which of these would you reach for on a rainy afternoon?",
+  "source": null,
+  "status": "ok"
+ }
+]

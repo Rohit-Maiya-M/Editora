@@ -1,0 +1,582 @@
+[
+ {
+  "title": "Backyard Birds",
+  "words": [
+   "ROBIN",
+   "SPARROW",
+   "FINCH",
+   "WREN",
+   "CARDINAL",
+   "BLUEJAY",
+   "DOVE",
+   "SWALLOW",
+   "THRUSH",
+   "OWL",
+   "HAWK",
+   "EAGLE"
+  ],
+  "note": "Fun fact: Owls can turn their heads about 270 degrees.",
+  "source": "https://www.nationalgeographic.com/animals/article/how-owls-twist-heads-almost-360-degrees",
+  "evidence": "owls can rotate their necks a maximum of 270 degrees without breaking blood vessels or tearing tendons"
+ },
+ {
+  "title": "Fruit Bowl",
+  "words": [
+   "APPLE",
+   "PEAR",
+   "PLUM",
+   "GRAPE",
+   "BANANA",
+   "ORANGE",
+   "LEMON",
+   "PEACH",
+   "CHERRY",
+   "MANGO",
+   "MELON",
+   "PAPAYA"
+  ],
+  "note": "Fun fact: Botanically speaking, a banana is a berry.",
+  "source": "https://www.livescience.com/57477-why-are-bananas-considered-berries.html",
+  "evidence": "the banana is a berry, scientifically speaking, as are eggplants, grapes and oranges"
+ },
+ {
+  "title": "Garden Vegetables",
+  "words": [
+   "CARROT",
+   "ONION",
+   "PEAS",
+   "BEANS",
+   "POTATO",
+   "TOMATO",
+   "CABBAGE",
+   "SPINACH",
+   "CELERY",
+   "RADISH",
+   "TURNIP",
+   "PUMPKIN"
+  ],
+  "note": "Fun fact: Carrots have been grown in purple, yellow and red as well as orange.",
+  "source": "https://www.ars.usda.gov/midwest-area/madison-wi/vegetable-crops-research/docs/simon-carrot-facts/",
+  "evidence": "some yellow and purple in the Mideast, and some purple, yellow, and red from Turkey to India and China"
+ },
+ {
+  "title": "In the Kitchen",
+  "words": [
+   "SPOON",
+   "FORK",
+   "KNIFE",
+   "PLATE",
+   "BOWL",
+   "KETTLE",
+   "OVEN",
+   "TOASTER",
+   "WHISK",
+   "LADLE",
+   "APRON",
+   "PANTRY"
+  ],
+  "note": "Fun fact: The cloud above a kettle is tiny drops of water. Water vapor itself is invisible.",
+  "source": "https://energyeducation.ca/encyclopedia/Water_vapour",
+  "evidence": "Although invisible, water vapour is one component of the wet steam released by a boiling kettle, the visible portion is microscopic droplets"
+ },
+ {
+  "title": "Weather Watch",
+  "words": [
+   "SUNNY",
+   "CLOUDY",
+   "RAINY",
+   "WINDY",
+   "STORM",
+   "FOGGY",
+   "SNOW",
+   "HAIL",
+   "BREEZE",
+   "THUNDER",
+   "RAINBOW",
+   "FROST"
+  ],
+  "note": "Fun fact: Snow crystals grow with six sides.",
+  "source": "https://www.snowcrystals.com/science/science.html",
+  "evidence": "Snow crystals display that characteristic six-fold symmetry we are all familiar with"
+ },
+ {
+  "title": "Sea Creatures",
+  "words": [
+   "WHALE",
+   "DOLPHIN",
+   "SHARK",
+   "OCTOPUS",
+   "CRAB",
+   "LOBSTER",
+   "SEAL",
+   "TURTLE",
+   "STARFISH",
+   "SQUID",
+   "JELLYFISH",
+   "CLAM"
+  ],
+  "note": "Fun fact: An octopus has three hearts.",
+  "source": "https://www.livescience.com/how-many-hearts-does-an-octopus-have",
+  "evidence": "It turns out that an octopus has three hearts, Kirt Onthank, an octopus biologist at Walla Walla University"
+ },
+ {
+  "title": "Farm Animals",
+  "words": [
+   "COW",
+   "HORSE",
+   "SHEEP",
+   "GOAT",
+   "PIG",
+   "CHICKEN",
+   "DUCK",
+   "TURKEY",
+   "DONKEY",
+   "ROOSTER",
+   "GOOSE",
+   "LAMB"
+  ],
+  "note": "Fun fact: In studies, sheep have learned to recognize human faces.",
+  "source": "https://www.cam.ac.uk/research/news/sheep-are-able-to-recognise-human-faces-from-photographs",
+  "evidence": "Sheep can be trained to recognise human faces from photographic portraits"
+ },
+ {
+  "title": "Trees",
+  "words": [
+   "OAK",
+   "MAPLE",
+   "BIRCH",
+   "PINE",
+   "CEDAR",
+   "WILLOW",
+   "ELM",
+   "ASH",
+   "SPRUCE",
+   "POPLAR",
+   "CHESTNUT",
+   "WALNUT"
+  ],
+  "note": "Fun fact: In many trees, one growth ring usually marks one year.",
+  "source": "https://extension.psu.edu/what-exactly-are-growth-rings",
+  "evidence": "Growth rings are formed on an annual basis by trees growing in temperate regions"
+ },
+ {
+  "title": "Flowers",
+  "words": [
+   "ROSE",
+   "TULIP",
+   "DAISY",
+   "LILY",
+   "ORCHID",
+   "VIOLET",
+   "PANSY",
+   "POPPY",
+   "LILAC",
+   "JASMINE",
+   "MARIGOLD",
+   "PEONY"
+  ],
+  "note": "Fun fact: Tulips grow from bulbs that are planted in autumn.",
+  "source": "https://yardandgarden.extension.iastate.edu/faq/when-best-time-plant-tulips",
+  "evidence": "October is the ideal time to plant tulips, daffodils, and other spring-flowering bulbs in Iowa"
+ },
+ {
+  "title": "Herbs and Spices",
+  "words": [
+   "BASIL",
+   "THYME",
+   "SAGE",
+   "MINT",
+   "CUMIN",
+   "GINGER",
+   "CLOVE",
+   "NUTMEG",
+   "PEPPER",
+   "CINNAMON",
+   "OREGANO",
+   "PARSLEY"
+  ],
+  "note": "Fun fact: Cinnamon comes from the inner bark of a tree.",
+  "source": "https://www.kew.org/plants/cinnamon",
+  "evidence": "The fragrant spice comes from the inner bark of the Sri Lankan cinnamon tree"
+ },
+ {
+  "title": "Around the House",
+  "words": [
+   "SOFA",
+   "TABLE",
+   "CHAIR",
+   "LAMP",
+   "CARPET",
+   "WINDOW",
+   "DOOR",
+   "CURTAIN",
+   "PILLOW",
+   "SHELF",
+   "MIRROR",
+   "CLOCK"
+  ],
+  "note": "Try this: Look around the room. How many of these words can you spot?"
+ },
+ {
+  "title": "Days and Months",
+  "words": [
+   "MONDAY",
+   "TUESDAY",
+   "FRIDAY",
+   "SUNDAY",
+   "MARCH",
+   "APRIL",
+   "JUNE",
+   "JULY",
+   "AUGUST",
+   "MAY",
+   "OCTOBER",
+   "WEDNESDAY"
+  ],
+  "note": "Fun fact: A leap year adds an extra day to February.",
+  "source": "https://www.timeanddate.com/date/leapyear.html",
+  "evidence": "Leap years add one extra day to February, giving the year 366 days instead of 365"
+ },
+ {
+  "title": "Music Time",
+  "words": [
+   "PIANO",
+   "GUITAR",
+   "VIOLIN",
+   "DRUMS",
+   "FLUTE",
+   "TRUMPET",
+   "HARP",
+   "CELLO",
+   "MELODY",
+   "RHYTHM",
+   "CHOIR",
+   "TUNE"
+  ],
+  "note": "Fun fact: A violin has four strings.",
+  "source": "https://www.yamaha.com/en/musical_instrument_guide/violin/mechanism/mechanism002.html",
+  "evidence": "The violin has four strings"
+ },
+ {
+  "title": "Travel Day",
+  "words": [
+   "TICKET",
+   "SUITCASE",
+   "PASSPORT",
+   "TRAIN",
+   "AIRPORT",
+   "HOTEL",
+   "MAP",
+   "BUS",
+   "TAXI",
+   "JOURNEY",
+   "LUGGAGE",
+   "STATION"
+  ],
+  "note": "Try this: Name three things you would always pack."
+ },
+ {
+  "title": "The Seasons",
+  "words": [
+   "SPRING",
+   "SUMMER",
+   "AUTUMN",
+   "WINTER",
+   "BLOSSOM",
+   "HARVEST",
+   "SNOWFALL",
+   "SUNSHINE",
+   "LEAVES",
+   "WARMTH",
+   "CHILL",
+   "BREEZE"
+  ],
+  "note": "Fun fact: On an equinox, day and night are nearly equal in length.",
+  "source": "https://science.nasa.gov/solar-system/skywatching/night-sky-network/embracing-the-equinox/",
+  "evidence": "the length of day and night on the equinox isn't precisely equal"
+ },
+ {
+  "title": "Breakfast Table",
+  "words": [
+   "TOAST",
+   "BUTTER",
+   "JAM",
+   "CEREAL",
+   "PANCAKE",
+   "EGGS",
+   "BACON",
+   "COFFEE",
+   "JUICE",
+   "MUFFIN",
+   "YOGURT",
+   "HONEY"
+  ],
+  "note": "Try this: Which of these is your favourite on toast?"
+ },
+ {
+  "title": "Garden Tools",
+  "words": [
+   "SPADE",
+   "RAKE",
+   "HOE",
+   "TROWEL",
+   "SHEARS",
+   "HOSE",
+   "GLOVES",
+   "BARROW",
+   "SHOVEL",
+   "SEEDS",
+   "COMPOST",
+   "WATERING"
+  ],
+  "note": "Fun fact: Earthworms help loosen soil as they move through it.",
+  "source": "https://www.dpi.nsw.gov.au/agriculture/soils/guides/soil-biology/earthworms",
+  "evidence": "channelling and burrowing by earthworms loosens and aerates the soil and improves soil drainage"
+ },
+ {
+  "title": "Pets",
+  "words": [
+   "DOG",
+   "CAT",
+   "RABBIT",
+   "HAMSTER",
+   "PARROT",
+   "GOLDFISH",
+   "PONY",
+   "KITTEN",
+   "PUPPY",
+   "TURTLE",
+   "BUDGIE",
+   "FERRET"
+  ],
+  "note": "Try this: Which pet on this list have you had?"
+ },
+ {
+  "title": "Sweet Treats",
+  "words": [
+   "COOKIE",
+   "BROWNIE",
+   "CUPCAKE",
+   "FUDGE",
+   "CANDY",
+   "PUDDING",
+   "TRIFLE",
+   "CUSTARD",
+   "SORBET",
+   "WAFFLE",
+   "TOFFEE",
+   "CARAMEL"
+  ],
+  "note": "Fun fact: Caramel is made by heating sugar until it melts and its flavor changes.",
+  "source": "https://www.kingarthurbaking.com/blog/2022/12/12/how-to-make-caramel",
+  "evidence": "Caramel is made by heating sugar to the point where it melts, causing a breakdown of sucrose molecules into different flavor compounds"
+ },
+ {
+  "title": "Clothing",
+  "words": [
+   "SHIRT",
+   "TROUSERS",
+   "JACKET",
+   "SCARF",
+   "GLOVES",
+   "SOCKS",
+   "SWEATER",
+   "DRESS",
+   "HAT",
+   "BOOTS",
+   "COAT",
+   "SANDALS"
+  ],
+  "note": "Try this: Which item here would you wear on a cold day?"
+ },
+ {
+  "title": "Mountains and Rivers",
+  "words": [
+   "SUMMIT",
+   "VALLEY",
+   "CANYON",
+   "GLACIER",
+   "RIVER",
+   "STREAM",
+   "CLIFF",
+   "RIDGE",
+   "WATERFALL",
+   "MEADOW",
+   "LAKE",
+   "PEAK"
+  ],
+  "note": "Fun fact: A glacier is a huge mass of ice that slowly moves under its own weight.",
+  "source": "https://education.nationalgeographic.org/resource/glacier-moving-rivers-ice/",
+  "evidence": "The glacier begins to move under its own weight."
+ },
+ {
+  "title": "Hobbies",
+  "words": [
+   "KNITTING",
+   "READING",
+   "GARDENING",
+   "PAINTING",
+   "BAKING",
+   "SEWING",
+   "FISHING",
+   "HIKING",
+   "PUZZLES",
+   "CHESS",
+   "POTTERY",
+   "WRITING"
+  ],
+  "note": "Try this: Which hobby here would you like to try next?"
+ },
+ {
+  "title": "School Days",
+  "words": [
+   "PENCIL",
+   "ERASER",
+   "NOTEBOOK",
+   "DESK",
+   "TEACHER",
+   "LESSON",
+   "HOMEWORK",
+   "BOARD",
+   "CHALK",
+   "LIBRARY",
+   "SCIENCE",
+   "HISTORY"
+  ],
+  "note": "Try this: What was your favourite subject at school?"
+ },
+ {
+  "title": "Nature Walk",
+  "words": [
+   "TRAIL",
+   "FOREST",
+   "BROOK",
+   "PEBBLE",
+   "MOSS",
+   "FERN",
+   "ACORN",
+   "BUTTERFLY",
+   "SQUIRREL",
+   "BADGER",
+   "HEDGE",
+   "MEADOW"
+  ],
+  "note": "Fun fact: Squirrels bury acorns, and some forgotten ones sprout into new trees.",
+  "source": "https://ssec.si.edu/stemvisions-blog/why-do-squirrels-bury-nuts-and-other-mysteries",
+  "evidence": "When squirrels misplace these buried acorns they allow for these seeds to eventually grow into full oak trees"
+ },
+ {
+  "title": "Healthy Habits",
+  "words": [
+   "WALKING",
+   "STRETCH",
+   "WATER",
+   "SLEEP",
+   "SALAD",
+   "FRUIT",
+   "YOGA",
+   "BREATHE",
+   "REST",
+   "VITAMINS",
+   "FITNESS",
+   "BALANCE"
+  ],
+  "note": "Try this: Take a short walk when you finish this puzzle."
+ },
+ {
+  "title": "Coffee Shop",
+  "words": [
+   "LATTE",
+   "MOCHA",
+   "ESPRESSO",
+   "TEA",
+   "BISCUIT",
+   "SCONE",
+   "CREAM",
+   "SUGAR",
+   "MUG",
+   "BARISTA",
+   "COUNTER",
+   "CAPPUCCINO"
+  ],
+  "note": "Fun fact: Espresso is made by forcing hot water through finely ground coffee.",
+  "source": "https://www.espresso.co.nz/espresso-knowledge/what-is-espresso/",
+  "evidence": "Espresso is a concentrated beverage created by forcing a small volume of hot water under pressure through finely ground roasted coffee beans"
+ },
+ {
+  "title": "Sky and Space",
+  "words": [
+   "MOON",
+   "STAR",
+   "PLANET",
+   "COMET",
+   "GALAXY",
+   "ORBIT",
+   "SUN",
+   "ROCKET",
+   "METEOR",
+   "TELESCOPE",
+   "ECLIPSE",
+   "SATURN"
+  ],
+  "note": "Fun fact: Saturn's rings are made mostly of ice particles.",
+  "source": "https://www.esa.int/Science_Exploration/Space_Science/Cassini-Huygens/Saturn_s_rings",
+  "evidence": "The particles in Saturn's rings are composed primarily of water ice"
+ },
+ {
+  "title": "Holidays",
+  "words": [
+   "PARTY",
+   "GIFTS",
+   "CANDLES",
+   "BALLOON",
+   "FEAST",
+   "CAROLS",
+   "LANTERN",
+   "PARADE",
+   "FIREWORKS",
+   "CAKE",
+   "GREETING",
+   "FAMILY"
+  ],
+  "note": "Try this: Which celebration here is your favourite?"
+ },
+ {
+  "title": "Tools in the Shed",
+  "words": [
+   "HAMMER",
+   "SAW",
+   "DRILL",
+   "PLIERS",
+   "WRENCH",
+   "CHISEL",
+   "LADDER",
+   "NAILS",
+   "SCREWS",
+   "LEVEL",
+   "PAINT",
+   "BRUSH"
+  ],
+  "note": "Fun fact: A spirit level shows when a surface is flat by the bubble in its tube.",
+  "source": "https://www.thisoldhouse.com/tools/how-to-choose-and-use-a-level",
+  "evidence": "They use a liquid-filled vial with an air bubble to indicate when a surface is level or plumb"
+ },
+ {
+  "title": "Cozy Home",
+  "words": [
+   "BLANKET",
+   "FIREPLACE",
+   "SLIPPERS",
+   "TEAPOT",
+   "CANDLE",
+   "ARMCHAIR",
+   "RUG",
+   "COCOA",
+   "QUILT",
+   "LANTERN",
+   "BOOKS",
+   "KITTEN"
+  ],
+  "note": "Try this: Which of these would you reach for on a rainy afternoon?"
+ }
+]

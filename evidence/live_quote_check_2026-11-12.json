@@ -1,0 +1,129 @@
+{
+ "artifact": "live quote check",
+ "run_at": "2026-11-12T06:47+05:30 (IST)",
+ "command": "python -m editora.agent run OUT --live",
+ "source": "the 20 fact URLs in data/themes.json, fetched live from a Linux test environment",
+ "summary": "15 quotes found on their live page; 5 pages could not be fetched (HTTP 403), so those 5 are unverified, not passed",
+ "results": [
+  {
+   "puzzle": "Backyard Birds",
+   "url": "https://www.nationalgeographic.com/animals/article/how-owls-twist-heads-almost-360-degrees",
+   "status": "found",
+   "detail": ""
+  },
+  {
+   "puzzle": "Fruit Bowl",
+   "url": "https://www.livescience.com/57477-why-are-bananas-considered-berries.html",
+   "status": "found",
+   "detail": ""
+  },
+  {
+   "puzzle": "Garden Vegetables",
+   "url": "https://www.ars.usda.gov/midwest-area/madison-wi/vegetable-crops-research/docs/simon-carrot-facts/",
+   "status": "found",
+   "detail": ""
+  },
+  {
+   "puzzle": "In the Kitchen",
+   "url": "https://energyeducation.ca/encyclopedia/Water_vapour",
+   "status": "found",
+   "detail": ""
+  },
+  {
+   "puzzle": "Weather Watch",
+   "url": "https://www.snowcrystals.com/science/science.html",
+   "status": "found",
+   "detail": ""
+  },
+  {
+   "puzzle": "Sea Creatures",
+   "url": "https://www.livescience.com/how-many-hearts-does-an-octopus-have",
+   "status": "found",
+   "detail": ""
+  },
+  {
+   "puzzle": "Farm Animals",
+   "url": "https://www.cam.ac.uk/research/news/sheep-are-able-to-recognise-human-faces-from-photographs",
+   "status": "found",
+   "detail": ""
+  },
+  {
+   "puzzle": "Trees",
+   "url": "https://extension.psu.edu/what-exactly-are-growth-rings",
+   "status": "found",
+   "detail": ""
+  },
+  {
+   "puzzle": "Flowers",
+   "url": "https://yardandgarden.extension.iastate.edu/faq/when-best-time-plant-tulips",
+   "status": "found",
+   "detail": ""
+  },
+  {
+   "puzzle": "Herbs and Spices",
+   "url": "https://www.kew.org/plants/cinnamon",
+   "status": "fetch_failed",
+   "detail": "Blocked: HTTP 403"
+  },
+  {
+   "puzzle": "Days and Months",
+   "url": "https://www.timeanddate.com/date/leapyear.html",
+   "status": "fetch_failed",
+   "detail": "Blocked: HTTP 403"
+  },
+  {
+   "puzzle": "Music Time",
+   "url": "https://www.yamaha.com/en/musical_instrument_guide/violin/mechanism/mechanism002.html",
+   "status": "found",
+   "detail": ""
+  },
+  {
+   "puzzle": "The Seasons",
+   "url": "https://science.nasa.gov/solar-system/skywatching/night-sky-network/embracing-the-equinox/",
+   "status": "found",
+   "detail": ""
+  },
+  {
+   "puzzle": "Garden Tools",
+   "url": "https://www.dpi.nsw.gov.au/agriculture/soils/guides/soil-biology/earthworms",
+   "status": "fetch_failed",
+   "detail": "Blocked: HTTP 403"
+  },
+  {
+   "puzzle": "Sweet Treats",
+   "url": "https://www.kingarthurbaking.com/blog/2022/12/12/how-to-make-caramel",
+   "status": "found",
+   "detail": ""
+  },
+  {
+   "puzzle": "Mountains and Rivers",
+   "url": "https://education.nationalgeographic.org/resource/glacier-moving-rivers-ice/",
+   "status": "found",
+   "detail": ""
+  },
+  {
+   "puzzle": "Nature Walk",
+   "url": "https://ssec.si.edu/stemvisions-blog/why-do-squirrels-bury-nuts-and-other-mysteries",
+   "status": "fetch_failed",
+   "detail": "Blocked: HTTP 403"
+  },
+  {
+   "puzzle": "Coffee Shop",
+   "url": "https://www.espresso.co.nz/espresso-knowledge/what-is-espresso/",
+   "status": "fetch_failed",
+   "detail": "Blocked: HTTP 403"
+  },
+  {
+   "puzzle": "Sky and Space",
+   "url": "https://www.esa.int/Science_Exploration/Space_Science/Cassini-Huygens/Saturn_s_rings",
+   "status": "found",
+   "detail": ""
+  },
+  {
+   "puzzle": "Tools in the Shed",
+   "url": "https://www.thisoldhouse.com/tools/how-to-choose-and-use-a-level",
+   "status": "found",
+   "detail": ""
+  }
+ ]
+}

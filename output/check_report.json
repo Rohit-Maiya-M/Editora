@@ -1,0 +1,70 @@
+[
+ [
+  "OK",
+  "page count 43 within 24-828"
+ ],
+ [
+  "WARN",
+  "page-count range depends on ink/paper/trim: 24-828 shown for paperback trim sizes; exact range depends on ink/paper/trim, so a pass is not proof"
+ ],
+ [
+  "OK",
+  "all pages 8.5x11.0 in (no-bleed layout)"
+ ],
+ [
+  "OK",
+  "86 font reference(s) checked; not embedded: none"
+ ],
+ [
+  "OK",
+  "no raster images in interior (vector only); DPI check not applicable"
+ ],
+ [
+  "OK",
+  "cover 17.347x11.250 in vs formula 17.347x11.250 (white paper, 43 pages)"
+ ],
+ [
+  "OK",
+  "cover fonts embedded (not embedded: none)"
+ ],
+ [
+  "OK",
+  "cover is one page"
+ ],
+ [
+  "OK",
+  "title+subtitle 91 chars; rule: Your title and subtitle together must be fewer than 200 characters"
+ ],
+ [
+  "OK",
+  "description present"
+ ],
+ [
+  "OK",
+  "AI-disclosure draft covers text/images/translation (owner answers KDP truthfully)"
+ ],
+ [
+  "NEEDS_INPUT",
+  "author name not set (owner must provide it)"
+ ],
+ [
+  "WARN",
+  "not verified: Inside/outside margin sizes for this page count (KDP sets minimums by page count; confirm in KDP's previewer)"
+ ],
+ [
+  "WARN",
+  "not verified: Keyword count/length and category rules"
+ ],
+ [
+  "WARN",
+  "not verified: Spine text minimum page count and barcode area size on the back cover"
+ ],
+ [
+  "WARN",
+  "not verified: Whether KDP accepts 8.5x11 black-and-white at the printing cost you expect (use KDP's own price calculator)"
+ ],
+ [
+  "WARN",
+  "not verified: KDP Terms on automated account access: official page not readable by our fetcher; no automation of KDP pages is included in this kit"
+ ]
+]

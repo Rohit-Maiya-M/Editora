@@ -1,0 +1,75 @@
+{
+ "stages": {
+  "load_config": {
+   "status": "ran",
+   "verdict": "read",
+   "detail": "config.json and metadata.json read.",
+   "attempts": 1
+  },
+  "load_text": {
+   "status": "ran",
+   "verdict": "no generator",
+   "detail": "Text was written by an AI assistant earlier and stored in data/themes.json. No model is called by this tool. No human has reviewed it.",
+   "attempts": 1
+  },
+  "research": {
+   "status": "ran",
+   "verdict": "stored evidence, weak",
+   "detail": "Shows evidence gathered earlier; does not search the web. Industry data covers children's activity books only. Theme is a hypothesis, not a proven seller.",
+   "attempts": 1
+  },
+  "facts": {
+   "status": "ran",
+   "verdict": "quoted, agent-verified",
+   "detail": "20 fact lines each have a source URL and a quote the agent matched against the live page on 11 Nov (see data/source_manifest.json). No other person has checked them.",
+   "attempts": 1
+  },
+  "quote_check": {
+   "status": "skipped",
+   "verdict": "not run",
+   "detail": "Live quote check is off in this default run (needs internet); it was not run here. A separate live run is stored at evidence/live_quote_check_2026-11-12.json. Enable with: python -m editora.agent run OUT --live"
+  },
+  "edit_lint": {
+   "status": "ran",
+   "verdict": "phrase lint only",
+   "detail": "0 stock-phrase hit(s). This run did not apply any model edit suggestion. The optional local editor shows suggestions for a human to apply; neither feature detects AI authorship.",
+   "attempts": 1
+  },
+  "build": {
+   "status": "ran",
+   "verdict": "files generated",
+   "detail": "43-page interior and a full-wrap cover. Looks checked on rendered pages by the agent. Not opened in KDP's previewer.",
+   "attempts": 1
+  },
+  "check": {
+   "status": "ran",
+   "verdict": "needs your input",
+   "detail": "author name not set (owner must provide it). 6 item(s) could not be verified (see report).",
+   "attempts": 1
+  },
+  "pack": {
+   "status": "ran",
+   "verdict": "files written",
+   "detail": "listing.md and OWNER_STEPS.md for a manual upload. The upload steps have not been tried by a person.",
+   "attempts": 1
+  },
+  "publish_live": {
+   "status": "unavailable",
+   "verdict": "unavailable in this build",
+   "detail": "Not implemented and not live-tested. This does not claim KDP bans automation; the terms are unresolved."
+  },
+  "handoff": {
+   "status": "waiting",
+   "verdict": "waiting for the owner",
+   "detail": "Owner reviews the files and any blocking items."
+  }
+ },
+ "submitted": false,
+ "blocking": [
+  "Theme is a hypothesis: evidence for large-print word search for seniors is weak (third-party blogs).",
+  "A person still needs to read and approve the book text. AI-generated content must be disclosed truthfully where required.",
+  "Needs input: author name not set (owner must provide it)"
+ ],
+ "notes": [],
+ "backend": "file"
+}

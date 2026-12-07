@@ -1,0 +1,142 @@
+{
+ "checked_at": "2026-11-11T22:55+05:30",
+ "method": "Manual match by the agent on 11 Nov (20/20), plus automated stage quote_check (python -m editora.agent run OUT --live). Run 12 Nov 05:13: 15 found, 5 sources return HTTP 403 to the tool (kew.org, timeanddate.com, dpi.nsw.gov.au, ssec.si.edu, espresso.co.nz) and stay 'unverified' there; the first four were matched by hand with another fetcher on 11 Nov, espresso.co.nz matched by curl. One bad quote (glacier) was found and fixed.",
+ "fact_sources": [
+  {
+   "puzzle": "Backyard Birds",
+   "url": "https://www.nationalgeographic.com/animals/article/how-owls-twist-heads-almost-360-degrees",
+   "quote": "owls can rotate their necks a maximum of 270 degrees without breaking blood vessels or tearing tendons",
+   "quote_found_on_page": true
+  },
+  {
+   "puzzle": "Fruit Bowl",
+   "url": "https://www.livescience.com/57477-why-are-bananas-considered-berries.html",
+   "quote": "the banana is a berry, scientifically speaking, as are eggplants, grapes and oranges",
+   "quote_found_on_page": true
+  },
+  {
+   "puzzle": "Garden Vegetables",
+   "url": "https://www.ars.usda.gov/midwest-area/madison-wi/vegetable-crops-research/docs/simon-carrot-facts/",
+   "quote": "some yellow and purple in the Mideast, and some purple, yellow, and red from Turkey to India and China",
+   "quote_found_on_page": true
+  },
+  {
+   "puzzle": "In the Kitchen",
+   "url": "https://energyeducation.ca/encyclopedia/Water_vapour",
+   "quote": "Although invisible, water vapour is one component of the wet steam released by a boiling kettle, the visible portion is microscopic droplets",
+   "quote_found_on_page": true
+  },
+  {
+   "puzzle": "Weather Watch",
+   "url": "https://www.snowcrystals.com/science/science.html",
+   "quote": "Snow crystals display that characteristic six-fold symmetry we are all familiar with",
+   "quote_found_on_page": true
+  },
+  {
+   "puzzle": "Sea Creatures",
+   "url": "https://www.livescience.com/how-many-hearts-does-an-octopus-have",
+   "quote": "It turns out that an octopus has three hearts, Kirt Onthank, an octopus biologist at Walla Walla University",
+   "quote_found_on_page": true
+  },
+  {
+   "puzzle": "Farm Animals",
+   "url": "https://www.cam.ac.uk/research/news/sheep-are-able-to-recognise-human-faces-from-photographs",
+   "quote": "Sheep can be trained to recognise human faces from photographic portraits",
+   "quote_found_on_page": true
+  },
+  {
+   "puzzle": "Trees",
+   "url": "https://extension.psu.edu/what-exactly-are-growth-rings",
+   "quote": "Growth rings are formed on an annual basis by trees growing in temperate regions",
+   "quote_found_on_page": true
+  },
+  {
+   "puzzle": "Flowers",
+   "url": "https://yardandgarden.extension.iastate.edu/faq/when-best-time-plant-tulips",
+   "quote": "October is the ideal time to plant tulips, daffodils, and other spring-flowering bulbs in Iowa",
+   "quote_found_on_page": true
+  },
+  {
+   "puzzle": "Herbs and Spices",
+   "url": "https://www.kew.org/plants/cinnamon",
+   "quote": "The fragrant spice comes from the inner bark of the Sri Lankan cinnamon tree",
+   "quote_found_on_page": true
+  },
+  {
+   "puzzle": "Days and Months",
+   "url": "https://www.timeanddate.com/date/leapyear.html",
+   "quote": "Leap years add one extra day to February, giving the year 366 days instead of 365",
+   "quote_found_on_page": true
+  },
+  {
+   "puzzle": "Music Time",
+   "url": "https://www.yamaha.com/en/musical_instrument_guide/violin/mechanism/mechanism002.html",
+   "quote": "The violin has four strings",
+   "quote_found_on_page": true
+  },
+  {
+   "puzzle": "The Seasons",
+   "url": "https://science.nasa.gov/solar-system/skywatching/night-sky-network/embracing-the-equinox/",
+   "quote": "the length of day and night on the equinox isn't precisely equal",
+   "quote_found_on_page": true
+  },
+  {
+   "puzzle": "Garden Tools",
+   "url": "https://www.dpi.nsw.gov.au/agriculture/soils/guides/soil-biology/earthworms",
+   "quote": "channelling and burrowing by earthworms loosens and aerates the soil and improves soil drainage",
+   "quote_found_on_page": true
+  },
+  {
+   "puzzle": "Sweet Treats",
+   "url": "https://www.kingarthurbaking.com/blog/2022/12/12/how-to-make-caramel",
+   "quote": "Caramel is made by heating sugar to the point where it melts, causing a breakdown of sucrose molecules into different flavor compounds",
+   "quote_found_on_page": true
+  },
+  {
+   "puzzle": "Mountains and Rivers",
+   "url": "https://education.nationalgeographic.org/resource/glacier-moving-rivers-ice/",
+   "quote": "The glacier begins to move under its own weight.",
+   "quote_found_on_page": true
+  },
+  {
+   "puzzle": "Nature Walk",
+   "url": "https://ssec.si.edu/stemvisions-blog/why-do-squirrels-bury-nuts-and-other-mysteries",
+   "quote": "When squirrels misplace these buried acorns they allow for these seeds to eventually grow into full oak trees",
+   "quote_found_on_page": true
+  },
+  {
+   "puzzle": "Coffee Shop",
+   "url": "https://www.espresso.co.nz/espresso-knowledge/what-is-espresso/",
+   "quote": "Espresso is a concentrated beverage created by forcing a small volume of hot water under pressure through finely ground roasted coffee beans",
+   "quote_found_on_page": true
+  },
+  {
+   "puzzle": "Sky and Space",
+   "url": "https://www.esa.int/Science_Exploration/Space_Science/Cassini-Huygens/Saturn_s_rings",
+   "quote": "The particles in Saturn's rings are composed primarily of water ice",
+   "quote_found_on_page": true
+  },
+  {
+   "puzzle": "Tools in the Shed",
+   "url": "https://www.thisoldhouse.com/tools/how-to-choose-and-use-a-level",
+   "quote": "They use a liquid-filled vial with an air bubble to indicate when a surface is level or plumb",
+   "quote_found_on_page": true
+  }
+ ],
+ "kdp_help_pages": [
+  "https://kdp.amazon.com/en_US/help/topic/GK2MKZUL6U3SFBPZ",
+  "https://kdp.amazon.com/en_US/help/topic/G201097560",
+  "https://kdp.amazon.com/en_US/help/topic/GVBQ3CMEQW3W2VL6",
+  "https://kdp.amazon.com/en_US/help/topic/G201857950",
+  "https://kdp.amazon.com/en_US/help/topic/G202169030",
+  "https://kdp.amazon.com/en_US/help/topic/GGE5T76TWKA85DJM",
+  "https://kdp.amazon.com/en_US/help/topic/G200672390"
+ ],
+ "kdp_terms_unresolved": "https://kdp.amazon.com/en_US/help/topic/G200627430 did not return readable text.",
+ "market_sources": [
+  "https://inkchamps.com/blog/best-activity-puzzle-book-niches-amazon-kdp-2026/ (tier C)",
+  "https://www.midastools.co/blog/kdp-coloring-book-market-saturated-2026 (tier C)",
+  "https://www.publishersweekly.com/pw/print/20260817/101056-hot-activity-book-sector-offers-screen-free-fun.html (tier A, children's activity books +18%)"
+ ],
+ "humanizer_checklist": "https://github.com/blader/humanizer (MIT; read only, no code run)"
+}

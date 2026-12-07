@@ -1,0 +1,103 @@
+{
+ "read_on": "2026-11-11",
+ "mode": "stored evidence, not live research",
+ "ranked_tier_c_only": [
+  {
+   "niche": "Large-print word search for seniors",
+   "score_in_source": 75,
+   "median_bsr": 2396,
+   "typical_price_usd": 13.99,
+   "royalty_usd": 5.19,
+   "new_books_on_page_one": "5 of 20",
+   "source": "https://inkchamps.com/blog/best-activity-puzzle-book-niches-amazon-kdp-2026/",
+   "source_date": "2026-11-06",
+   "source_method": "author searched Amazon.com page one on 2026-10-03 and read product pages (276 results, 249 books)",
+   "tier": "C: third-party blog that read Amazon pages by hand"
+  },
+  {
+   "niche": "Sudoku for adults",
+   "score_in_source": 67,
+   "median_bsr": 5194,
+   "typical_price_usd": 10.99,
+   "royalty_usd": 3.44,
+   "new_books_on_page_one": "6 of 20",
+   "source": "https://inkchamps.com/blog/best-activity-puzzle-book-niches-amazon-kdp-2026/",
+   "source_date": "2026-11-06",
+   "tier": "C: third-party blog that read Amazon pages by hand"
+  },
+  {
+   "niche": "Crosswords for adults",
+   "score_in_source": 67,
+   "median_bsr": 4788,
+   "typical_price_usd": 10.99,
+   "royalty_usd": 3.52,
+   "new_books_on_page_one": "6 of 20",
+   "source": "https://inkchamps.com/blog/best-activity-puzzle-book-niches-amazon-kdp-2026/",
+   "source_date": "2026-11-06",
+   "tier": "C: third-party blog that read Amazon pages by hand"
+  },
+  {
+   "niche": "Word search for adults (generic)",
+   "score_in_source": 43,
+   "median_bsr": 2160,
+   "typical_price_usd": 7.99,
+   "royalty_usd": 1.1,
+   "new_books_on_page_one": "2 of 20",
+   "source": "https://inkchamps.com/blog/best-activity-puzzle-book-niches-amazon-kdp-2026/",
+   "source_date": "2026-11-06",
+   "tier": "C: third-party blog that read Amazon pages by hand"
+  }
+ ],
+ "crowded_note": [
+  {
+   "niche": "Generic adult coloring book",
+   "score_in_source": null,
+   "median_bsr": null,
+   "typical_price_usd": 9.99,
+   "royalty_usd": null,
+   "new_books_on_page_one": "crowded: six names hold half of top-100 titles, median 1,416 ratings",
+   "source": "https://www.midastools.co/blog/kdp-coloring-book-market-saturated-2026",
+   "source_date": "2026-10-30",
+   "source_note": "Source sells a coloring-book generator and says so",
+   "tier": "C: third-party blog that read Amazon pages by hand"
+  }
+ ],
+ "industry_context": [
+  {
+   "claim": "US print children's activity-book unit sales were 16.7 million in 2025, up 18% on 2024, and tracking 18% above prior year through 2026-05-23 (Circana BookScan, as reported by Publishers Weekly).",
+   "tier": "A: industry data reported by a trade publication",
+   "source": "https://www.publishersweekly.com/pw/print/20260817/101056-hot-activity-book-sector-offers-screen-free-fun.html",
+   "source_date": "2026-08-17",
+   "limits": "Children's category, growth led by licensed brands (Pokemon, Netflix titles) and cozy coloring; says a quarter of US coloring books sold in 2026 were Coco Wyo titles. It does not cover large-print puzzles for adults.",
+   "page_read": true
+  }
+ ],
+ "unverified_leads": [
+  {
+   "claim": "US print book unit sales were flat to slightly down in the first half of 2026 (-0.3%, period ended 2026-07-04) per Circana BookScan.",
+   "tier": "A: industry data reported by a trade publication",
+   "source": "https://www.publishersweekly.com/pw/by-topic/industry-news/financial-reporting/article/100790-print-book-sales-flat-in-first-half-of-2026.html",
+   "source_date": "2026",
+   "limits": "Headline from search result; article body not read.",
+   "page_read": false
+  }
+ ],
+ "caveats": [
+  "Royalty figures are the source's own maths for a black-ink 8.5x11 book; recheck with KDP's own calculator before pricing.",
+  "Source says Amazon showed CAPTCHAs on some pages and some data was read six days later.",
+  "KDP weekly title limits are quoted by third parties only (https://doesitpay.org/amazon-kdp/research/); not read on an official KDP page."
+ ],
+ "conclusion": "No first-party data was found that supports large-print word search for seniors specifically. Activity books overall are growing (children's, licensed). A new unbranded title faces big incumbents. Treat the theme as a hypothesis to test with a real preview and the owner's judgment, not a proven seller.",
+ "owner_added": {
+  "total": 0,
+  "market_records": 0,
+  "market_quote_found": 0,
+  "other_records": 0,
+  "quote_found": 0,
+  "quote_not_found": 0,
+  "fetch_failed": 0,
+  "read": "No evidence added yet."
+ },
+ "strength": "weak",
+ "strength_note": "Fixed at weak. Source tier and number of sources never raise it automatically; a person must judge relevance, independence and method."
+}

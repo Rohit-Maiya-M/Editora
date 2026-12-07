@@ -1,0 +1,121 @@
+EDITORA AI — UPDATED PACKAGE VALIDATION
+CLEAN EXTRACTION: /workspace/editora-ai-reliability-final.zip -> /workspace/editora-ai-final-validation-20261114/editora-ai
+ARCHIVE SHA256: 845ed01bc89c7eaa365b32bfe4468fe3f546027af8795c379e5e0ac68fee18a8
+ARCHIVE BYTE SIZE: 2830508
+SCOPE: ResourceWarning cleanup only; runtime output/data behavior unchanged.
+WARNING POLICY: all checks ran with PYTHONWARNINGS=error::ResourceWarning.
+
+UNIT TESTS: PYTHONWARNINGS=error::ResourceWarning python -m unittest discover -s tests -p 'test_*.py' -v
+test_build_and_check (test_kit.T.test_build_and_check) ... ok
+test_checker_catches_bad_pdf (test_kit.T.test_checker_catches_bad_pdf) ... ok
+test_every_word_findable_and_deterministic (test_kit.T.test_every_word_findable_and_deterministic) ... ok
+test_meta_catches_long_title (test_kit.T.test_meta_catches_long_title) ... ok
+test_full_run_and_live_refused (test_kit.TAgent.test_full_run_and_live_refused) ... ok
+test_lint_finds_stock_phrases (test_kit.TAgent.test_lint_finds_stock_phrases) ... ok
+test_no_second_book_after_submitted (test_kit.TAgent.test_no_second_book_after_submitted) ... ok
+test_retry_then_ok_and_exhaust (test_kit.TAgent.test_retry_then_ok_and_exhaust) ... ok
+test_runtime_json_paths_close_files_without_warnings (test_kit.TAgent.test_runtime_json_paths_close_files_without_warnings) ... ok
+test_unknown_error_not_retried (test_kit.TAgent.test_unknown_error_not_retried) ... ok
+test_validate_rejects_bad (test_kit.TBackend.test_validate_rejects_bad) ... ok
+test_bad_hash_removes_partial_and_installs_nothing (test_model_download.ModelDownloadTests.test_bad_hash_removes_partial_and_installs_nothing) ... ok
+test_download_installs_only_after_verified_hash (test_model_download.ModelDownloadTests.test_download_installs_only_after_verified_hash) ... ok
+test_refuses_symlinked_model_destination_without_touching_target (test_model_download.ModelDownloadTests.test_refuses_symlinked_model_destination_without_touching_target) ... ok
+test_refuses_symlinked_model_directory (test_model_download.ModelDownloadTests.test_refuses_symlinked_model_directory) ... ok
+test_rejects_https_redirect_outside_hugging_face (test_model_download.ModelDownloadTests.test_rejects_https_redirect_outside_hugging_face) ... ok
+test_rejects_redirect_to_non_https (test_model_download.ModelDownloadTests.test_rejects_redirect_to_non_https) ... ok
+test_verified_existing_file_is_idempotent_and_wrong_file_is_not_overwritten (test_model_download.ModelDownloadTests.test_verified_existing_file_is_idempotent_and_wrong_file_is_not_overwritten) ... ok
+test_allow_private_explicit_and_size_limit (test_netguard_ingest.T.test_allow_private_explicit_and_size_limit) ... ok
+test_blocks_private_targets (test_netguard_ingest.T.test_blocks_private_targets) ... ok
+test_edit_suggestion_is_a_plain_text_result (test_netguard_ingest.T.test_edit_suggestion_is_a_plain_text_result) ... ok
+test_ingest_blocks_private_by_default (test_netguard_ingest.T.test_ingest_blocks_private_by_default) ... ok
+test_ingest_statuses (test_netguard_ingest.T.test_ingest_statuses) ... ok
+test_model_backend_contract_mock (test_netguard_ingest.T.test_model_backend_contract_mock) ... ok
+test_model_endpoint_is_loopback_only_and_rejects_credentials (test_netguard_ingest.T.test_model_endpoint_is_loopback_only_and_rejects_credentials) ... ok
+test_redirect_to_private_blocked (test_netguard_ingest.T.test_redirect_to_private_blocked) ... ok
+test_shortlist_uses_ingested (test_netguard_ingest.T.test_shortlist_uses_ingested) ... ok
+test_theme_review_uses_temperature_zero_and_checks_each_word (test_netguard_ingest.T.test_theme_review_uses_temperature_zero_and_checks_each_word) ... ok
+test_check_endpoint_messages (test_netguard_ingest.TDoctor.test_check_endpoint_messages) ... ok
+test_api_keys_are_not_supported_or_read_from_environment (test_netguard_ingest.TGenerate.test_api_keys_are_not_supported_or_read_from_environment) ... ok
+test_candidates_staged_and_themes_untouched (test_netguard_ingest.TGenerate.test_candidates_staged_and_themes_untouched) ... ok
+test_missing_config_is_a_clear_error (test_netguard_ingest.TGenerate.test_missing_config_is_a_clear_error) ... ok
+test_unsourced_fact_removed_and_unfit_dropped (test_netguard_ingest.TGenerate.test_unsourced_fact_removed_and_unfit_dropped) ... ok
+test_search_parses_caches_and_validates (test_netguard_ingest.TLeads.test_search_parses_caches_and_validates) ... ok
+test_atomic_write_refuses_symlink_and_endpoint_scheme (test_netguard_ingest.TScreen.test_atomic_write_refuses_symlink_and_endpoint_scheme) ... ok
+test_hardening (test_netguard_ingest.TScreen.test_hardening) ... ok
+test_author_set_clears_needs_input (test_recovery.T.test_author_set_clears_needs_input) ... ok
+test_corrupt_config_gives_readable_error_and_recovers (test_recovery.T.test_corrupt_config_gives_readable_error_and_recovers) ... ok
+test_invalid_puzzles_block_with_reason (test_recovery.T.test_invalid_puzzles_block_with_reason) ... ok
+test_missing_and_corrupt_themes (test_recovery.T.test_missing_and_corrupt_themes) ... ok
+test_keeps_only_valid_puzzles_after_failed_tries (test_salvage.SalvageTest.test_keeps_only_valid_puzzles_after_failed_tries) ... ok
+test_atomic_write_rejects_target_and_parent_symlinks (test_textedit.TextEditTests.test_atomic_write_rejects_target_and_parent_symlinks) ... ok
+test_invalid_lengths_controls_and_targets_are_rejected (test_textedit.TextEditTests.test_invalid_lengths_controls_and_targets_are_rejected) ... ok
+test_note_update_changes_only_selected_puzzle (test_textedit.TextEditTests.test_note_update_changes_only_selected_puzzle) ... ok
+test_stale_source_is_not_overwritten (test_textedit.TextEditTests.test_stale_source_is_not_overwritten) ... ok
+test_suggestion_is_not_applied_until_apply_function_is_called (test_textedit.TextEditTests.test_suggestion_is_not_applied_until_apply_function_is_called) ... ok
+test_agent_live_stage_flags_missing_quote (test_verify.T.test_agent_live_stage_flags_missing_quote) ... ok
+test_default_run_skips_live (test_verify.T.test_default_run_skips_live) ... ok
+test_found_notfound_failed (test_verify.T.test_found_notfound_failed) ... ok
+test_cmudict_has_common_english_words (test_word_review.WordReviewTests.test_cmudict_has_common_english_words) ... ok
+test_dictionary_dependency_failure_is_explicit (test_word_review.WordReviewTests.test_dictionary_dependency_failure_is_explicit) ... ok
+test_dictionary_exact_and_closed_compound (test_word_review.WordReviewTests.test_dictionary_exact_and_closed_compound) ... ok
+test_flags_nonword_and_off_theme_without_dropping_any_word (test_word_review.WordReviewTests.test_flags_nonword_and_off_theme_without_dropping_any_word) ... ok
+test_model_failure_is_a_warning_and_words_remain (test_word_review.WordReviewTests.test_model_failure_is_a_warning_and_words_remain) ... ok
+
+----------------------------------------------------------------------
+Ran 54 tests in 106.438s
+
+OK
+30 puzzles, interior 43 pages, cover 17.347x11.250 in, spine 0.097 in
+
+SECURITY TEST: PYTHONWARNINGS=error::ResourceWarning python tests/security_test.py
+PASS traversal blocked /f/../../secret.txt
+PASS traversal blocked /f/..%2f..%2fsecret.txt
+PASS traversal blocked /f/%2e%2e/%2e%2e/secret.txt
+PASS traversal blocked /f/state.json%00.pdf
+PASS traversal blocked /f/config.json
+PASS cross-origin POST refused
+PASS POST without origin refused
+PASS bad Host refused
+PASS same-origin POST ok and author escaped
+PASS puzzle text escaped in error page
+RESULT: all passed
+
+BROWSER TEST: PYTHONWARNINGS=error::ResourceWarning python tests/browser_test.py
+PASS overview shows no-run state
+PASS banner says unavailable in this build
+PASS run completes and shows stages table
+PASS author shows needs input, not ready
+PASS no 'not permitted' wording
+PASS stage log expands
+PASS details saved message
+PASS after author set, check no longer needs input
+PASS research page shows tiers and caveats
+PASS blog numbers labelled unverified
+PASS private URL ingest refused with readable reason
+PASS failed evidence row shown, not as found
+PASS evidence summary says not proof of sales
+PASS catalog lookup shows leads labelled not sales (or a readable failure)
+PASS lead table present when lookup worked
+PASS create page loads with model settings
+PASS model address saved, nothing sent yet
+PASS test connection reports a readable result
+PASS candidates appear from the model
+PASS candidates labelled model-generated, unreviewed
+PASS dictionary/theme review is visible
+PASS editing page explains human approval
+PASS rewrite appears as a suggestion
+PASS suggestion did not change saved book text
+PASS explicit Apply changes the selected text
+PASS accept adds puzzles and keeps a backup
+PASS accepted puzzles appear in the puzzle list
+PASS run after accepting completes
+PASS invalid puzzle JSON is rejected with a readable message
+   msg: Not saved: Puzzle 'X': needs 8 to 14 words
+PASS non-JSON rejected
+RESULT: all passed
+VALIDATION SUMMARY
+Unit tests: 54 passed, 0 failed.
+Security checks: 10 passed, 0 failed.
+Browser checks: 30 passed, 0 failed.
+ResourceWarnings: none; warning-as-error validation passed.
+OVERALL: PASS — these results are from the clean extraction of the ZIP identified above.

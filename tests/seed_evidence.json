@@ -1,0 +1,14 @@
+[
+ {
+  "url": "https://www.cam.ac.uk/research/news/sheep-are-able-to-recognise-human-faces-from-photographs",
+  "claim": "Sheep can be trained to recognise human faces (example record for the UI test, not book research)",
+  "quote": "Sheep can be trained to recognise human faces from photographic portraits",
+  "tier": "B",
+  "retrieved_at": "2026-11-12T05:16:54+0530",
+  "method": "fetched by Editora AI; quote text-matched against page",
+  "page_sha256": "3ed8be38a583c70d8c26c3c3def3c0861863a39eae4f8d83fb3632c1f4a1c9f9",
+  "status": "quote_found",
+  "meaning": "The page contained this text when read. Not proof the claim is true or that it sells.",
+  "purpose": "ui_test_example"
+ }
+]

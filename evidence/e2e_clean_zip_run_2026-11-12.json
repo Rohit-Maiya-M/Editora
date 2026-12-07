@@ -1,0 +1,39 @@
+{
+ "date": "2026-11-12 20:09 IST",
+ "what": "End-to-end run from a clean extract of CP9 (zip as uploaded), following START_HERE: core venv + pip install -r requirements.txt, doctor, UI on 8765, llama_cpp.server (already installed llama-cpp-python 0.3.36 and already downloaded Qwen2.5-1.5B-Instruct Q4_K_M, not re-downloaded; pip of llama-cpp-python was NOT re-run), port 8088, n_ctx 2048.",
+ "results": {
+  "doctor": "ran, core packages ok",
+  "genconfig_save": "ok (model name given: qwen2.5-1.5b-instruct-q4_k_m; server lists its model id as the file path and still answered)",
+  "test_connection": "ok, 'Models reported' message",
+  "generate": [
+   {
+    "brief": "3 easy cooking-themed puzzles for seniors",
+    "outcome": "failed validation after retries (8-14 words needed), 47 s"
+   },
+   {
+    "brief": "3 puzzles about kitchen and baking, 10 words each",
+    "outcome": "failed validation after retries ('BAKING SODA' has a space)"
+   },
+   {
+    "brief": "3 puzzles about garden birds, 10 words each",
+    "outcome": "1 candidate of 3 requested, 8 words"
+   }
+  ],
+  "accept": "added 1 puzzle, themes.json.bak written",
+  "run_pipeline": "finished, interior.pdf and cover_fullwrap.pdf written (31 puzzles)",
+  "quality": "The accepted candidate 'Birds in the Garden' contains SHEEP and RABBIT are not birds. Every automatic check passed. A person must read the words."
+ },
+ "not_verified": [
+  "Windows",
+  "fresh pip install of llama-cpp-python",
+  "Ollama",
+  "KDP Previewer"
+ ],
+ "rerun_cp10_20_10": {
+  "what": "Clean extract of the CP10 zip (33 tests OK, 8.2s), same server/model, 3 briefs, same setup caveats (existing llama-cpp-python install and model file, no fresh install).",
+  "cooking for seniors": "failed validation (wrong word counts) after 3 tries",
+  "kitchen and baking": "3 candidates kept; words include FLATULCEW (not a word), BUTLER, DECKLE, LADDER, HATCH, GLASS, HEATER, INDIGENOUS in kitchen puzzles",
+  "garden birds": "3 candidates kept; every puzzle has non-birds (SHEEP, TURKEY, PANDA, WATERFALL, RABBIT, OCTOPUS, TURTLE, DOLPHIN)",
+  "conclusion": "Format checks pass, content is unusable without heavy human editing at 1.5B. This model is a plumbing test, not a usable puzzle writer. Nothing from these runs is in the shipped themes.json (30 hand-curated puzzles)."
+ }
+}

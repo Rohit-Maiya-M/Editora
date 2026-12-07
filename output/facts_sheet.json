@@ -1,0 +1,242 @@
+[
+ {
+  "puzzle": "Backyard Birds",
+  "kind": "fact",
+  "text": "Fun fact: Owls can turn their heads about 270 degrees.",
+  "source": "https://www.nationalgeographic.com/animals/article/how-owls-twist-heads-almost-360-degrees",
+  "quote": "owls can rotate their necks a maximum of 270 degrees without breaking blood vessels or tearing tendons",
+  "status": "quoted"
+ },
+ {
+  "puzzle": "Fruit Bowl",
+  "kind": "fact",
+  "text": "Fun fact: Botanically speaking, a banana is a berry.",
+  "source": "https://www.livescience.com/57477-why-are-bananas-considered-berries.html",
+  "quote": "the banana is a berry, scientifically speaking, as are eggplants, grapes and oranges",
+  "status": "quoted"
+ },
+ {
+  "puzzle": "Garden Vegetables",
+  "kind": "fact",
+  "text": "Fun fact: Carrots have been grown in purple, yellow and red as well as orange.",
+  "source": "https://www.ars.usda.gov/midwest-area/madison-wi/vegetable-crops-research/docs/simon-carrot-facts/",
+  "quote": "some yellow and purple in the Mideast, and some purple, yellow, and red from Turkey to India and China",
+  "status": "quoted"
+ },
+ {
+  "puzzle": "In the Kitchen",
+  "kind": "fact",
+  "text": "Fun fact: The cloud above a kettle is tiny drops of water. Water vapor itself is invisible.",
+  "source": "https://energyeducation.ca/encyclopedia/Water_vapour",
+  "quote": "Although invisible, water vapour is one component of the wet steam released by a boiling kettle, the visible portion is microscopic droplets",
+  "status": "quoted"
+ },
+ {
+  "puzzle": "Weather Watch",
+  "kind": "fact",
+  "text": "Fun fact: Snow crystals grow with six sides.",
+  "source": "https://www.snowcrystals.com/science/science.html",
+  "quote": "Snow crystals display that characteristic six-fold symmetry we are all familiar with",
+  "status": "quoted"
+ },
+ {
+  "puzzle": "Sea Creatures",
+  "kind": "fact",
+  "text": "Fun fact: An octopus has three hearts.",
+  "source": "https://www.livescience.com/how-many-hearts-does-an-octopus-have",
+  "quote": "It turns out that an octopus has three hearts, Kirt Onthank, an octopus biologist at Walla Walla University",
+  "status": "quoted"
+ },
+ {
+  "puzzle": "Farm Animals",
+  "kind": "fact",
+  "text": "Fun fact: In studies, sheep have learned to recognize human faces.",
+  "source": "https://www.cam.ac.uk/research/news/sheep-are-able-to-recognise-human-faces-from-photographs",
+  "quote": "Sheep can be trained to recognise human faces from photographic portraits",
+  "status": "quoted"
+ },
+ {
+  "puzzle": "Trees",
+  "kind": "fact",
+  "text": "Fun fact: In many trees, one growth ring usually marks one year.",
+  "source": "https://extension.psu.edu/what-exactly-are-growth-rings",
+  "quote": "Growth rings are formed on an annual basis by trees growing in temperate regions",
+  "status": "quoted"
+ },
+ {
+  "puzzle": "Flowers",
+  "kind": "fact",
+  "text": "Fun fact: Tulips grow from bulbs that are planted in autumn.",
+  "source": "https://yardandgarden.extension.iastate.edu/faq/when-best-time-plant-tulips",
+  "quote": "October is the ideal time to plant tulips, daffodils, and other spring-flowering bulbs in Iowa",
+  "status": "quoted"
+ },
+ {
+  "puzzle": "Herbs and Spices",
+  "kind": "fact",
+  "text": "Fun fact: Cinnamon comes from the inner bark of a tree.",
+  "source": "https://www.kew.org/plants/cinnamon",
+  "quote": "The fragrant spice comes from the inner bark of the Sri Lankan cinnamon tree",
+  "status": "quoted"
+ },
+ {
+  "puzzle": "Around the House",
+  "kind": "prompt",
+  "text": "Try this: Look around the room. How many of these words can you spot?",
+  "source": null,
+  "quote": null,
+  "status": "prompt"
+ },
+ {
+  "puzzle": "Days and Months",
+  "kind": "fact",
+  "text": "Fun fact: A leap year adds an extra day to February.",
+  "source": "https://www.timeanddate.com/date/leapyear.html",
+  "quote": "Leap years add one extra day to February, giving the year 366 days instead of 365",
+  "status": "quoted"
+ },
+ {
+  "puzzle": "Music Time",
+  "kind": "fact",
+  "text": "Fun fact: A violin has four strings.",
+  "source": "https://www.yamaha.com/en/musical_instrument_guide/violin/mechanism/mechanism002.html",
+  "quote": "The violin has four strings",
+  "status": "quoted"
+ },
+ {
+  "puzzle": "Travel Day",
+  "kind": "prompt",
+  "text": "Try this: Name three things you would always pack.",
+  "source": null,
+  "quote": null,
+  "status": "prompt"
+ },
+ {
+  "puzzle": "The Seasons",
+  "kind": "fact",
+  "text": "Fun fact: On an equinox, day and night are nearly equal in length.",
+  "source": "https://science.nasa.gov/solar-system/skywatching/night-sky-network/embracing-the-equinox/",
+  "quote": "the length of day and night on the equinox isn't precisely equal",
+  "status": "quoted"
+ },
+ {
+  "puzzle": "Breakfast Table",
+  "kind": "prompt",
+  "text": "Try this: Which of these is your favourite on toast?",
+  "source": null,
+  "quote": null,
+  "status": "prompt"
+ },
+ {
+  "puzzle": "Garden Tools",
+  "kind": "fact",
+  "text": "Fun fact: Earthworms help loosen soil as they move through it.",
+  "source": "https://www.dpi.nsw.gov.au/agriculture/soils/guides/soil-biology/earthworms",
+  "quote": "channelling and burrowing by earthworms loosens and aerates the soil and improves soil drainage",
+  "status": "quoted"
+ },
+ {
+  "puzzle": "Pets",
+  "kind": "prompt",
+  "text": "Try this: Which pet on this list have you had?",
+  "source": null,
+  "quote": null,
+  "status": "prompt"
+ },
+ {
+  "puzzle": "Sweet Treats",
+  "kind": "fact",
+  "text": "Fun fact: Caramel is made by heating sugar until it melts and its flavor changes.",
+  "source": "https://www.kingarthurbaking.com/blog/2022/12/12/how-to-make-caramel",
+  "quote": "Caramel is made by heating sugar to the point where it melts, causing a breakdown of sucrose molecules into different flavor compounds",
+  "status": "quoted"
+ },
+ {
+  "puzzle": "Clothing",
+  "kind": "prompt",
+  "text": "Try this: Which item here would you wear on a cold day?",
+  "source": null,
+  "quote": null,
+  "status": "prompt"
+ },
+ {
+  "puzzle": "Mountains and Rivers",
+  "kind": "fact",
+  "text": "Fun fact: A glacier is a huge mass of ice that slowly moves under its own weight.",
+  "source": "https://education.nationalgeographic.org/resource/glacier-moving-rivers-ice/",
+  "quote": "The glacier begins to move under its own weight.",
+  "status": "quoted"
+ },
+ {
+  "puzzle": "Hobbies",
+  "kind": "prompt",
+  "text": "Try this: Which hobby here would you like to try next?",
+  "source": null,
+  "quote": null,
+  "status": "prompt"
+ },
+ {
+  "puzzle": "School Days",
+  "kind": "prompt",
+  "text": "Try this: What was your favourite subject at school?",
+  "source": null,
+  "quote": null,
+  "status": "prompt"
+ },
+ {
+  "puzzle": "Nature Walk",
+  "kind": "fact",
+  "text": "Fun fact: Squirrels bury acorns, and some forgotten ones sprout into new trees.",
+  "source": "https://ssec.si.edu/stemvisions-blog/why-do-squirrels-bury-nuts-and-other-mysteries",
+  "quote": "When squirrels misplace these buried acorns they allow for these seeds to eventually grow into full oak trees",
+  "status": "quoted"
+ },
+ {
+  "puzzle": "Healthy Habits",
+  "kind": "prompt",
+  "text": "Try this: Take a short walk when you finish this puzzle.",
+  "source": null,
+  "quote": null,
+  "status": "prompt"
+ },
+ {
+  "puzzle": "Coffee Shop",
+  "kind": "fact",
+  "text": "Fun fact: Espresso is made by forcing hot water through finely ground coffee.",
+  "source": "https://www.espresso.co.nz/espresso-knowledge/what-is-espresso/",
+  "quote": "Espresso is a concentrated beverage created by forcing a small volume of hot water under pressure through finely ground roasted coffee beans",
+  "status": "quoted"
+ },
+ {
+  "puzzle": "Sky and Space",
+  "kind": "fact",
+  "text": "Fun fact: Saturn's rings are made mostly of ice particles.",
+  "source": "https://www.esa.int/Science_Exploration/Space_Science/Cassini-Huygens/Saturn_s_rings",
+  "quote": "The particles in Saturn's rings are composed primarily of water ice",
+  "status": "quoted"
+ },
+ {
+  "puzzle": "Holidays",
+  "kind": "prompt",
+  "text": "Try this: Which celebration here is your favourite?",
+  "source": null,
+  "quote": null,
+  "status": "prompt"
+ },
+ {
+  "puzzle": "Tools in the Shed",
+  "kind": "fact",
+  "text": "Fun fact: A spirit level shows when a surface is flat by the bubble in its tube.",
+  "source": "https://www.thisoldhouse.com/tools/how-to-choose-and-use-a-level",
+  "quote": "They use a liquid-filled vial with an air bubble to indicate when a surface is level or plumb",
+  "status": "quoted"
+ },
+ {
+  "puzzle": "Cozy Home",
+  "kind": "prompt",
+  "text": "Try this: Which of these would you reach for on a rainy afternoon?",
+  "source": null,
+  "quote": null,
+  "status": "prompt"
+ }
+]
